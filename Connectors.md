@@ -1,2 +1,0 @@
-# Test
-drapejs is designed to fetch data from one or more back-ends. We call these "connectors". You can easily create your own for your preferred back-end. This documentation covers the official packages made by core drapejs developers.
